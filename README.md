@@ -1,5 +1,7 @@
 # mappu
 
+👉 [Support this work via GitHub Sponsors](https://github.com/sponsors/xenodium) by [@xenodium](https://github.com/xenodium) (check out my [blog](https://xenodium.com))
+
 Search Apple Maps from the command line on macOS. Results are printed as
 JSON (name, address, phone, website, Apple Maps link, coordinates, and more),
 which makes them easy to consume from scripts, editors, or agents.
