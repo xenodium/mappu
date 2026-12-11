@@ -25,11 +25,6 @@ mappu --map "bakery"               # also render a map snapshot of the results
 Preview images and map snapshots are cached under `~/Library/Caches/mappu`. Pass
 `--no-cache` to refetch them.
 
-## Eshell
-
-`eshell-mappu.el` provides a `mappu` Eshell command that renders results
-(with inline images) instead of raw JSON.
-
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
