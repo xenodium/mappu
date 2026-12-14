@@ -8,11 +8,15 @@ which makes them easy to consume from scripts, editors, or agents.
 
 Requires macOS 15 or later.
 
-## Build
+## Install
 
 ```sh
-swift build -c release   # binary at .build/release/mappu
+make install   # build and copy mappu into /opt/homebrew/bin
+make link      # or build and symlink it instead, so rebuilds are live
 ```
+
+Use `PREFIX=...` to install elsewhere (e.g. `make install PREFIX=~/.local`).
+`make uninstall` / `make unlink` remove it.
 
 ## Usage
 
